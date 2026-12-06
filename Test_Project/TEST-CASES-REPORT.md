@@ -19,7 +19,7 @@
 
 ## Test Design and Wait Strategy
 
-- **Page Objects:** `HomePage`, `FeaturePage`, `DemoPage`, `MarketplacePage`, `RegisterPage`, `LoginPage`, `ShowcasePage`, `ContactPage`, `PartnerPage`, `BlogPage`, and `DownloadPage` contain page locators and methods for reading page state or interacting with tabs. Assertions are kept in each page's test class.
+- **Page Objects:** `HomePage`, `FeaturePage`, `DemoPage`, `MarketplacePage`, `RegisterPage`, `LoginPage`, `ShowcasePage`, `ContactPage`, `PartnerPage`, `BlogPage`, and `DownloadPage` are located under `src/main/java/org/example/pages`. They contain page locators and methods for reading page state or interacting with tabs. Assertions are kept in the corresponding test classes under `src/test/java/org/example/tests`.
 - **Browser management:** `BaseTest` starts one Microsoft Edge instance per test class and closes it after the tests. Both headed and headless modes are supported.
 - **Wait strategy:** Selenium `WebDriverWait` waits up to 20 seconds for page content and tab changes after interaction. The suite does not use fixed sleeps or implicit waits.
 - **TestNG groups:** `critical`, `happy`, and `regression`. `src/test/resources/testng.xml` runs tests for all eleven pages.
