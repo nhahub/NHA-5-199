@@ -1,5 +1,7 @@
 # OpenCart Website Testing Project
 
+![OpenCart Testing Project Infographic](./Infograph)
+
 A Software Testing project covering **manual test design and execution** alongside **Selenium-based UI automation** for selected pages of the public OpenCart website.
 
 The project combines requirements and user-story analysis, test cases, traceability, defect reporting, execution summaries, and an automated regression suite built with Java, Selenium WebDriver, TestNG, and the Page Object Model (POM).
