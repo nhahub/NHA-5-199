@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OpenCart Page Test Suite" parallel="false">
+    <test name="OpenCart page checks">
+        <classes>
+            <class name="org.example.tests.HomePageTest"/>
+            <class name="org.example.tests.FeaturePageTest"/>
+            <class name="org.example.tests.DemoPageTest"/>
+            <class name="org.example.tests.MarketplacePageTest"/>
+            <class name="org.example.tests.RegisterPageTest"/>
+            <class name="org.example.tests.LoginPageTest"/>
+            <class name="org.example.tests.ShowcasePageTest"/>
+            <class name="org.example.tests.ContactPageTest"/>
+            <class name="org.example.tests.PartnerPageTest"/>
+            <class name="org.example.tests.BlogPageTest"/>
+            <class name="org.example.tests.DownloadPageTest"/>
+        </classes>
+    </test>
+</suite>
