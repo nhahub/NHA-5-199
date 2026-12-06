@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/infographic.png" alt="OpenCart Testing Project Infographic" width="100%"/>
+<img src="assets/opencart_infographic.png" alt="OpenCart Testing Project Infographic" width="100%"/>
 
 <br/><br/>
 
@@ -48,19 +48,19 @@
 
 This project puts the public **[OpenCart](https://www.opencart.com/)** website through a full quality cycle, from reading requirements to shipping a regression suite that anyone can run with a single command.
 
-| | |
-|---|---|
-| 🎯 **Target** | [opencart.com](https://www.opencart.com/), 11 public pages |
-| 🧭 **Approach** | Manual test design and execution, then Selenium UI automation |
-| 📅 **Manual testing window** | 28 October 2026 → 5 November 2026 |
-| ⚡ **Latest automation run** | 6 December 2026: 65 tests, 0 failures, about 47 seconds |
-| 🏫 **Program** | Digital Egypt Pioneers Initiative (DEPI), Software Testing track |
+|                              |                                                                  |
+| ---------------------------- | ---------------------------------------------------------------- |
+| 🎯 **Target**                | [opencart.com](https://www.opencart.com/), 11 public pages       |
+| 🧭 **Approach**              | Manual test design and execution, then Selenium UI automation    |
+| 📅 **Manual testing window** | 28 October 2026 → 5 November 2026                                |
+| ⚡ **Latest automation run** | 6 December 2026: 65 tests, 0 failures, about 47 seconds          |
+| 🏫 **Program**               | Digital Egypt Pioneers Initiative (DEPI), Software Testing track |
 
 <br/>
 
 ## 🧭 The Blueprint
 
-Two halves that complete each other: humans find what's *wrong*, automation guards what's *right*.
+Two halves that complete each other: humans find what's _wrong_, automation guards what's _right_.
 
 ```mermaid
 flowchart LR
@@ -98,22 +98,22 @@ pie showData title Manual execution, 481 test cases
 
 ### Coverage by module
 
-| Module | 📖 User stories | 🧾 Test cases |
-|---|---:|---:|
-| Landing Page & Features | 33 | 191 |
-| Login, Register & Resources | 30 | 102 |
-| Demo & Marketplace | 15 | 136 |
-| Blog & Download | 10 | 52 |
-| **Total** | **88** | **481** |
+| Module                      | 📖 User stories | 🧾 Test cases |
+| --------------------------- | --------------: | ------------: |
+| Landing Page & Features     |              33 |           191 |
+| Login, Register & Resources |              30 |           102 |
+| Demo & Marketplace          |              15 |           136 |
+| Blog & Download             |              10 |            52 |
+| **Total**                   |          **88** |       **481** |
 
 ### 🐞 Defect snapshot
 
 48 defect records were logged. 35 carry full severity and status metadata; the other 13 have an ID and title but incomplete fields.
 
-| | 🔴 High | 🟠 Medium | 🟢 Low | ⚪ Not filled in |
-|---|---:|---:|---:|---:|
-| **Severity** | 2 | 9 | 24 | 13 |
-| **Priority** | 6 | 9 | 20 | 13 |
+|              | 🔴 High | 🟠 Medium | 🟢 Low | ⚪ Not filled in |
+| ------------ | ------: | --------: | -----: | ---------------: |
+| **Severity** |       2 |         9 |     24 |               13 |
+| **Priority** |       6 |         9 |     20 |               13 |
 
 All 35 fully documented defects are in `New` status. They cover newsletter validation and subscription feedback, download and release-notes navigation, login and registration behavior, landing page content and links, marketplace filters and search, and demo access and documentation links.
 
@@ -127,15 +127,15 @@ All 35 fully documented defects are in `New` status. They cover newsletter valid
 
 `OpenCart_Combined_Test_Report_Full.xlsx` contains seven sheets:
 
-| Sheet | Purpose |
-|---|---|
-| `Project_Info` | Project metadata and testing type |
-| `User_Stories` | User stories, features, acceptance criteria, and modules |
-| `Test_Cases` | Preconditions, steps, test data, expected and actual results, status, priority, execution cycle |
-| `Traceability` | Maps every user story to its linked test cases |
-| `Bug_Report` | Defect IDs, reproduction steps, expected vs actual results, severity, priority, status |
-| `Summary_Report` | Requirement coverage and execution summary |
-| `Comments` | Additional test-case comments |
+| Sheet            | Purpose                                                                                         |
+| ---------------- | ----------------------------------------------------------------------------------------------- |
+| `Project_Info`   | Project metadata and testing type                                                               |
+| `User_Stories`   | User stories, features, acceptance criteria, and modules                                        |
+| `Test_Cases`     | Preconditions, steps, test data, expected and actual results, status, priority, execution cycle |
+| `Traceability`   | Maps every user story to its linked test cases                                                  |
+| `Bug_Report`     | Defect IDs, reproduction steps, expected vs actual results, severity, priority, status          |
+| `Summary_Report` | Requirement coverage and execution summary                                                      |
+| `Comments`       | Additional test-case comments                                                                   |
 
 </details>
 
@@ -186,41 +186,41 @@ Downloads     ██████   6
 
 Every test is tagged with a TestNG group so you can slice the suite by intent:
 
-| Group | Meaning |
-|---|---|
-| 🔴 `critical` | The page loads and its key destinations are right |
-| 🟢 `happy` | Expected content and elements are all there |
+| Group           | Meaning                                                       |
+| --------------- | ------------------------------------------------------------- |
+| 🔴 `critical`   | The page loads and its key destinations are right             |
+| 🟢 `happy`      | Expected content and elements are all there                   |
 | 🔵 `regression` | Navigation, filters, and sections that must not quietly break |
 
 ### 🧰 Tech stack
 
-| Technology | Role |
-|---|---|
-| **Java 21** | Automation language |
-| **Selenium WebDriver 4.54.0** | Browser automation |
-| **TestNG 7.11.0** | Annotations, assertions, groups, suite config |
-| **Maven + Surefire 3.5.4** | Build, dependency management, test execution, reports |
-| **Microsoft Edge** | Target browser (headed or headless) |
-| **Page Object Model** | Clean separation of page structure and test logic |
+| Technology                    | Role                                                  |
+| ----------------------------- | ----------------------------------------------------- |
+| **Java 21**                   | Automation language                                   |
+| **Selenium WebDriver 4.54.0** | Browser automation                                    |
+| **TestNG 7.11.0**             | Annotations, assertions, groups, suite config         |
+| **Maven + Surefire 3.5.4**    | Build, dependency management, test execution, reports |
+| **Microsoft Edge**            | Target browser (headed or headless)                   |
+| **Page Object Model**         | Clean separation of page structure and test logic     |
 
 <details>
 <summary><b>🔬 Page-by-page coverage</b></summary>
 
 <br/>
 
-| Page | What the tests verify |
-|---|---|
-| **Home** | Page load, hero content, primary links, feature section, marketplace and cloud sections, awards, navigation |
-| **Features** | Page load, feature categories, default content, administration content, tab switching, navigation |
-| **Demo** | Page load, Store Front and Administration destinations, demo cards, access notice, documentation link, navigation |
-| **Marketplace** | Page load, search controls, categories, extension cards, license filters, version and sort options, navigation |
-| **Registration** | Page load, required fields, labels, country options, form configuration, navigation |
-| **Login** | Page load, email and password fields, form configuration, password recovery, registration link, navigation |
-| **Showcase** | Page load, success stories, carousel indicators, store cards, categories, navigation |
-| **Contact** | Page load, contact fields, reason options, support email, office information, support and navigation links |
-| **Partner Directory** | Page load, partner cards, directory filters, application link, pagination, navigation |
-| **Blog** | Page load, article cards, categories, search, newsletter and trending UI, pagination, navigation |
-| **Downloads** | Page load, latest release link, version and release info, installation guide, suggested extensions, navigation |
+| Page                  | What the tests verify                                                                                             |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **Home**              | Page load, hero content, primary links, feature section, marketplace and cloud sections, awards, navigation       |
+| **Features**          | Page load, feature categories, default content, administration content, tab switching, navigation                 |
+| **Demo**              | Page load, Store Front and Administration destinations, demo cards, access notice, documentation link, navigation |
+| **Marketplace**       | Page load, search controls, categories, extension cards, license filters, version and sort options, navigation    |
+| **Registration**      | Page load, required fields, labels, country options, form configuration, navigation                               |
+| **Login**             | Page load, email and password fields, form configuration, password recovery, registration link, navigation        |
+| **Showcase**          | Page load, success stories, carousel indicators, store cards, categories, navigation                              |
+| **Contact**           | Page load, contact fields, reason options, support email, office information, support and navigation links        |
+| **Partner Directory** | Page load, partner cards, directory filters, application link, pagination, navigation                             |
+| **Blog**              | Page load, article cards, categories, search, newsletter and trending UI, pagination, navigation                  |
+| **Downloads**         | Page load, latest release link, version and release info, installation guide, suggested extensions, navigation    |
 
 Full test IDs and objectives: [`Test_Project/TEST-CASES-REPORT.md`](./Test_Project/TEST-CASES-REPORT.md)
 
@@ -288,13 +288,13 @@ target/surefire-reports/emailable-report.html
 
 ## 📦 Treasure Chest
 
-| | Deliverable | What it is |
-|---|---|---|
-| 📘 | [`OpenCart_Test_Plan (2).pdf`](./OpenCart_Test_Plan%20%282%29.pdf) | Test plan: approach and planned coverage |
-| 📗 | [`OpenCart_Combined_Test_Report_Full.xlsx`](./OpenCart_Combined_Test_Report_Full.xlsx) | Manual workbook: stories, cases, traceability, defects, summary |
-| ☕ | [`Test_Project/`](./Test_Project) | Java / Selenium / TestNG automation suite |
-| 📝 | [`TEST-CASES-REPORT.md`](./Test_Project/TEST-CASES-REPORT.md) | Documentation of every automated check, by page |
-| 🖼️ | [`OpenCart_Testing_Infographic.pptx`](./OpenCart_Testing_Infographic.pptx) | Editable infographic source |
+|     | Deliverable                                                                            | What it is                                                      |
+| --- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| 📘  | [`OpenCart_Test_Plan (2).pdf`](./OpenCart_Test_Plan%20%282%29.pdf)                     | Test plan: approach and planned coverage                        |
+| 📗  | [`OpenCart_Combined_Test_Report_Full.xlsx`](./OpenCart_Combined_Test_Report_Full.xlsx) | Manual workbook: stories, cases, traceability, defects, summary |
+| ☕  | [`Test_Project/`](./Test_Project)                                                      | Java / Selenium / TestNG automation suite                       |
+| 📝  | [`TEST-CASES-REPORT.md`](./Test_Project/TEST-CASES-REPORT.md)                          | Documentation of every automated check, by page                 |
+| 🖼️  | [`OpenCart_Testing_Infographic.pptx`](./OpenCart_Testing_Infographic.pptx)             | Editable infographic source                                     |
 
 <details>
 <summary><b>🗂️ Project structure</b></summary>
@@ -349,7 +349,7 @@ NHA-5-199/
 
 <br/>
 
-### *Quality today… a more reliable tomorrow.*
+### _Quality today… a more reliable tomorrow._
 
 Built with ☕ and Java by **3EISH W JAVA TEAM** for the **Digital Egypt Pioneers Initiative**
 
