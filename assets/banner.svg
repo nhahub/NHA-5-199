@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="OpenCart Website Testing - Manual QA, Selenium Automation, Page Object Model">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#081a45"><animate attributeName="stop-color" values="#081a45;#2a1470;#081a45" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset=".55" stop-color="#14367f"/>
+<stop offset="1" stop-color="#5b21b6"><animate attributeName="stop-color" values="#5b21b6;#0e6ba8;#5b21b6" dur="10s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="ttl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9d6ff"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+<clipPath id="r"><rect width="1200" height="300" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#grid)"/>
+<circle cx="683" cy="330" r="7" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;22 -380" dur="12.2s" begin="-0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1117" cy="330" r="6" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;2 -380" dur="11.9s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="459" cy="330" r="5" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-15 -380" dur="9.7s" begin="-4.1s" repeatCount="indefinite"/></circle>
+<circle cx="205" cy="330" r="13" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-23 -380" dur="12.4s" begin="-10.2s" repeatCount="indefinite"/></circle>
+<circle cx="477" cy="330" r="15" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;6 -380" dur="14.0s" begin="-13.3s" repeatCount="indefinite"/></circle>
+<circle cx="832" cy="330" r="5" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;24 -380" dur="16.8s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="292" cy="330" r="9" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;6 -380" dur="12.4s" begin="-6.7s" repeatCount="indefinite"/></circle>
+<circle cx="651" cy="330" r="13" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;7 -380" dur="15.5s" begin="-2.8s" repeatCount="indefinite"/></circle>
+<circle cx="404" cy="330" r="10" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;6 -380" dur="9.8s" begin="-7.0s" repeatCount="indefinite"/></circle>
+<circle cx="142" cy="330" r="14" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-3 -380" dur="10.6s" begin="-7.2s" repeatCount="indefinite"/></circle>
+<circle cx="663" cy="330" r="12" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-11 -380" dur="13.7s" begin="-6.2s" repeatCount="indefinite"/></circle>
+<circle cx="528" cy="330" r="7" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;6 -380" dur="14.6s" begin="-3.6s" repeatCount="indefinite"/></circle>
+<circle cx="634" cy="330" r="13" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-2 -380" dur="13.0s" begin="-4.5s" repeatCount="indefinite"/></circle>
+<circle cx="609" cy="330" r="14" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-4 -380" dur="16.8s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<circle cx="357" cy="330" r="10" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-28 -380" dur="10.2s" begin="-5.0s" repeatCount="indefinite"/></circle>
+<circle cx="178" cy="330" r="13" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-10 -380" dur="13.6s" begin="-11.9s" repeatCount="indefinite"/></circle>
+<circle cx="716" cy="330" r="16" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;21 -380" dur="11.8s" begin="-5.9s" repeatCount="indefinite"/></circle>
+<circle cx="954" cy="330" r="6" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;0 -380" dur="15.7s" begin="-14.9s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="330" r="5" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;6 -380" dur="14.8s" begin="-4.6s" repeatCount="indefinite"/></circle>
+<circle cx="932" cy="330" r="9" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-8 -380" dur="14.7s" begin="-13.1s" repeatCount="indefinite"/></circle>
+<circle cx="66" cy="330" r="12" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;1 -380" dur="11.8s" begin="-7.2s" repeatCount="indefinite"/></circle>
+<circle cx="140" cy="330" r="8" fill="#2fb85a" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-15 -380" dur="15.1s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<circle cx="834" cy="330" r="11" fill="#e8434c" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-20 -380" dur="16.3s" begin="-8.1s" repeatCount="indefinite"/></circle>
+<circle cx="939" cy="330" r="11" fill="#e8434c" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;22 -380" dur="13.4s" begin="-11.8s" repeatCount="indefinite"/></circle>
+<circle cx="901" cy="330" r="13" fill="#b9bec8" opacity=".38"><animateTransform attributeName="transform" type="translate" values="0 0;-8 -380" dur="11.2s" begin="-4.7s" repeatCount="indefinite"/></circle>
+<g>
+<path d="M0 262 Q150 236 300 262 T600 262 T900 262 T1200 262 T1500 262 T1800 262 V300 H0Z" fill="#ffffff" opacity=".07"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="14s" repeatCount="indefinite"/></path>
+<path d="M0 274 Q150 252 300 274 T600 274 T900 274 T1200 274 T1500 274 T1800 274 V300 H0Z" fill="#6ee7ff" opacity=".10"><animateTransform attributeName="transform" type="translate" values="-600 0;0 0" dur="9s" repeatCount="indefinite"/></path>
+</g>
+<rect x="272" y="30" width="656" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#9fd0ff" stroke-opacity=".5"/>
+<text x="600" y="52" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#cfe3ff">DIGITAL EGYPT PIONEERS INITIATIVE  •  SOFTWARE TESTING TRACK</text>
+<text x="600" y="143" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="800" fill="url(#ttl)">OpenCart Website Testing</text>
+<rect x="580" y="160" width="40" height="4" rx="2" fill="#6ee7ff"><animate attributeName="x" values="580;400;580" dur="4s" repeatCount="indefinite"/><animate attributeName="width" values="40;400;40" dur="4s" repeatCount="indefinite"/></rect>
+<text x="600" y="203" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="600" fill="#8fd3ff">Manual QA  ×  Selenium Automation  ×  Page Object Model</text>
+<text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-style="italic" fill="#d8c8ff">Ensure Quality  •  Improve Reliability  •  Deliver Excellence</text>
+</g>
+</svg>
