@@ -56,23 +56,23 @@ This project puts **[OpenCart](https://www.opencart.com/)** through a complete q
 
 ### The problem and our answer
 
-| | |
-| --- | --- |
-| **Problem** | An e-commerce platform is complex. Without a reliable test process, defects and broken features reach users. |
-| **Solution** | A layered strategy: manual testing, UI automation, API testing, database testing, and structured defect tracking. |
-| **Target** | [opencart.com](https://www.opencart.com/), 11 public pages for the UI work, plus a simulated OpenCart database for SQL testing |
-| **Manual testing window** | 28 October 2026 → 5 November 2026 |
-| **Latest automation run** | 6 December 2026: 65 tests, 0 failures, about 47 seconds |
+|                           |                                                                                                                                |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Problem**               | An e-commerce platform is complex. Without a reliable test process, defects and broken features reach users.                   |
+| **Solution**              | A layered strategy: manual testing, UI automation, API testing, database testing, and structured defect tracking.              |
+| **Target**                | [opencart.com](https://www.opencart.com/), 11 public pages for the UI work, plus a simulated OpenCart database for SQL testing |
+| **Manual testing window** | 28 October 2026 → 5 November 2026                                                                                              |
+| **Latest automation run** | 6 December 2026: 65 tests, 0 failures, about 47 seconds                                                                        |
 
 ### Testing layers at a glance
 
-| Layer | Tool | Scale | Result |
-| --- | --- | --- | --- |
-| 🧪 **Manual** | Excel workbook, Jira | 88 user stories, 481 test cases | 434 passed · 45 failed · 2 rejected |
-| 🤖 **UI automation** | Java 21, Selenium, TestNG, Maven | 65 tests on 11 pages | 65 passed |
-| 🔌 **API** | Postman | 55 test cases across 8 modules | 44 passed · 3 failed · 8 blocked |
-| 🗄️ **Database** | MySQL + SQL | 4 tables, 8 data checks, 4 integrity rules | 8 of 8 checks passed |
-| 🧠 **AI evaluation** | DeepEval + Gemini | 20 sampled test cases | 4 pass · 16 flagged for review |
+| Layer                | Tool                             | Scale                                      | Result                              |
+| -------------------- | -------------------------------- | ------------------------------------------ | ----------------------------------- |
+| 🧪 **Manual**        | Excel workbook, Jira             | 88 user stories, 481 test cases            | 434 passed · 45 failed · 2 rejected |
+| 🤖 **UI automation** | Java 21, Selenium, TestNG, Maven | 65 tests on 11 pages                       | 65 passed                           |
+| 🔌 **API**           | Postman                          | 55 test cases across 8 modules             | 44 passed · 3 failed · 8 blocked    |
+| 🗄️ **Database**      | MySQL + SQL                      | 4 tables, 8 data checks, 4 integrity rules | 8 of 8 checks passed                |
+| 🧠 **AI evaluation** | DeepEval + Gemini                | 20 sampled test cases                      | 4 pass · 16 flagged for review      |
 
 <br/>
 
@@ -262,17 +262,17 @@ Full test IDs and objectives: [`Test_Project/TEST-CASES-REPORT.md`](./Test_Proje
 
 API test cases were designed from an **OpenCart Postman collection**, driven by one base URL variable (`{{site_url}}`), with a test script per request that checks status code, response time and content type.
 
-| Module       | Total | Pass | Fail | Blocked | Pass % |
-| ------------ | ----: | ---: | ---: | ------: | -----: |
-| Login        |     7 |    4 |    2 |       1 |    57% |
-| Register     |     6 |    5 |    0 |       1 |    83% |
-| Demo         |     5 |    4 |    0 |       1 |    80% |
-| Marketplace  |     8 |    7 |    0 |       1 |    88% |
-| Blog         |     6 |    5 |    0 |       1 |    83% |
-| Download     |     6 |    5 |    0 |       1 |    83% |
-| Landing Page |    10 |    8 |    1 |       1 |    80% |
-| Features     |     7 |    6 |    0 |       1 |    86% |
-| **Total**    |**55** |**44**|**3** |   **8** | **80%** |
+| Module       |  Total |   Pass |  Fail | Blocked |  Pass % |
+| ------------ | -----: | -----: | ----: | ------: | ------: |
+| Login        |      7 |      4 |     2 |       1 |     57% |
+| Register     |      6 |      5 |     0 |       1 |     83% |
+| Demo         |      5 |      4 |     0 |       1 |     80% |
+| Marketplace  |      8 |      7 |     0 |       1 |     88% |
+| Blog         |      6 |      5 |     0 |       1 |     83% |
+| Download     |      6 |      5 |     0 |       1 |     83% |
+| Landing Page |     10 |      8 |     1 |       1 |     80% |
+| Features     |      7 |      6 |     0 |       1 |     86% |
+| **Total**    | **55** | **44** | **3** |   **8** | **80%** |
 
 The suite mixes 46 positive and 9 negative cases, using `GET` (42), `HEAD` (8) and `POST` (5) requests.
 
@@ -334,25 +334,25 @@ erDiagram
 
 ### Integrity rules: does the database say no?
 
-| Rule | Behavior verified |
-| --- | --- |
-| Foreign key (child row) | An order for customer `999`, who doesn't exist, is rejected |
-| Foreign key (parent row) | A customer who still has orders can't be deleted |
-| `NOT NULL` | A customer without a last name is rejected |
-| `UNIQUE` | A second account with an existing email is rejected |
+| Rule                     | Behavior verified                                           |
+| ------------------------ | ----------------------------------------------------------- |
+| Foreign key (child row)  | An order for customer `999`, who doesn't exist, is rejected |
+| Foreign key (parent row) | A customer who still has orders can't be deleted            |
+| `NOT NULL`               | A customer without a last name is rejected                  |
+| `UNIQUE`                 | A second account with an existing email is rejected         |
 
 ### Data checks: 8 of 8 passed
 
-| ID | Check | Expected | Actual | Status |
-| --- | --- | :---: | :---: | :---: |
-| DB-01 | Number of tables | 4 | 4 | ✅ |
-| DB-02 | No duplicate emails | 0 | 0 | ✅ |
-| DB-03 | Passwords are hashed (not plain text) | 0 | 0 | ✅ |
-| DB-04 | Order total equals the sum of its products | 0 | 0 | ✅ |
-| DB-05 | No orphan orders | 0 | 0 | ✅ |
-| DB-06 | No negative stock | 0 | 0 | ✅ |
-| DB-07 | Seed customer count | 3 | 3 | ✅ |
-| DB-08 | Stock decreased after order (iPhone 15) | 49 | 49 | ✅ |
+| ID    | Check                                      | Expected | Actual | Status |
+| ----- | ------------------------------------------ | :------: | :----: | :----: |
+| DB-01 | Number of tables                           |    4     |   4    |   ✅   |
+| DB-02 | No duplicate emails                        |    0     |   0    |   ✅   |
+| DB-03 | Passwords are hashed (not plain text)      |    0     |   0    |   ✅   |
+| DB-04 | Order total equals the sum of its products |    0     |   0    |   ✅   |
+| DB-05 | No orphan orders                           |    0     |   0    |   ✅   |
+| DB-06 | No negative stock                          |    0     |   0    |   ✅   |
+| DB-07 | Seed customer count                        |    3     |   3    |   ✅   |
+| DB-08 | Stock decreased after order (iPhone 15)    |    49    |   49   |   ✅   |
 
 📄 The SQL is linked from [`Database Testing.pdf`](./Database%20Testing.pdf).
 
@@ -364,10 +364,10 @@ erDiagram
 
 To check the quality of the _test cases themselves_, a **stratified sample of 20 of the 481 cases** (5 per module) was scored with [DeepEval](https://github.com/confident-ai/deepeval), using Gemini as the judge. Each case is scored from 0 to 1, with a reason, on two custom G-Eval metrics:
 
-| Metric | Question it answers |
-| --- | --- |
-| **Correctness** | Is the case clear and executable? Clear preconditions and steps, usable data, and a specific, observable expected result |
-| **Requirement coverage** | Do the steps and expected result actually exercise the linked user story and acceptance criteria? |
+| Metric                   | Question it answers                                                                                                      |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| **Correctness**          | Is the case clear and executable? Clear preconditions and steps, usable data, and a specific, observable expected result |
+| **Requirement coverage** | Do the steps and expected result actually exercise the linked user story and acceptance criteria?                        |
 
 A score of **0.7 or higher is accepted**; anything lower flags the case for review.
 
@@ -452,17 +452,17 @@ target/surefire-reports/emailable-report.html
 
 ## 📦 Deliverables
 
-|     | Deliverable                                                                                      | What it is                                                           |
-| --- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| 📘  | [`OpenCart_Test_Plan.pdf`](./OpenCart_Test_Plan.pdf)                                             | Test plan: objectives, scope, roles, criteria, environment, risks    |
-| 📗  | [`OpenCart_Combined_Test_Report_Full.xlsx`](./OpenCart_Combined_Test_Report_Full.xlsx)           | Manual workbook: stories, cases, traceability, defects, summary      |
-| ☕  | [`Test_Project/`](./Test_Project)                                                                | Java / Selenium / TestNG automation suite                            |
-| 📝  | [`TEST-CASES-REPORT.md`](./Test_Project/TEST-CASES-REPORT.md)                                    | Documentation of every automated check, by page                      |
-| 🔌  | [`OpenCart_API_Test_Cases.xlsx`](./OpenCart_API_Test_Cases.xlsx)                                 | 55 API test cases with expected and actual results                   |
-| 🗄️  | [`Database Testing.pdf`](./Database%20Testing.pdf)                                               | Database testing deliverable (link to the SQL)                       |
-| 🧠  | [`Deepeval/`](./Deepeval)                                                                        | DeepEval runner script, 20-case sample, results workbook, plan notes |
-| 🎞️  | [`OpenCart_QA_Final_Presentation_New_Design.pptx`](./OpenCart_QA_Final_Presentation_New_Design.pptx) | Final QA presentation                                           |
-| 🖼️  | [`Infograph.png`](./Infograph.png)                                                               | One-page project infographic                                         |
+|     | Deliverable                                                                                          | What it is                                                           |
+| --- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| 📘  | [`OpenCart_Test_Plan.pdf`](./OpenCart_Test_Plan.pdf)                                                 | Test plan: objectives, scope, roles, criteria, environment, risks    |
+| 📗  | [`OpenCart_Combined_Test_Report_Full.xlsx`](./OpenCart_Combined_Test_Report_Full.xlsx)               | Manual workbook: stories, cases, traceability, defects, summary      |
+| ☕  | [`Test_Project/`](./Test_Project)                                                                    | Java / Selenium / TestNG automation suite                            |
+| 📝  | [`TEST-CASES-REPORT.md`](./Test_Project/TEST-CASES-REPORT.md)                                        | Documentation of every automated check, by page                      |
+| 🔌  | [`OpenCart_API_Test_Cases.xlsx`](./OpenCart_API_Test_Cases.xlsx)                                     | 55 API test cases with expected and actual results                   |
+| 🗄️  | [`Database Testing.pdf`](./Database%20Testing.pdf)                                                   | Database testing deliverable (link to the SQL)                       |
+| 🧠  | [`Deepeval/`](./Deepeval)                                                                            | DeepEval runner script, 20-case sample, results workbook, plan notes |
+| 🎞️  | [`OpenCart_QA_Final_Presentation_New_Design.pptx`](./OpenCart_QA_Final_Presentation_New_Design.pptx) | Final QA presentation                                                |
+| 🖼️  | [`Infograph.png`](./Infograph.png)                                                                   | One-page project infographic                                         |
 
 <details>
 <summary><b>🗂️ Project structure</b></summary>
@@ -509,17 +509,17 @@ NHA-5-199/
 
 ## 🧰 Tech Stack
 
-| Technology                    | Role                                                       |
-| ----------------------------- | ---------------------------------------------------------- |
-| **Java 21**                   | Automation language                                        |
-| **Selenium WebDriver 4.54.0** | Browser automation                                         |
-| **TestNG 7.11.0**             | Annotations, assertions, groups, suite configuration       |
-| **Maven + Surefire 3.5.4**    | Build, dependency management, test execution, reports      |
-| **Page Object Model**         | Separation of page structure and test logic                |
-| **Postman**                   | API request collection and test scripts                    |
-| **MySQL**                     | Simulated OpenCart database and SQL checks                 |
-| **DeepEval + Gemini**         | AI-based scoring of test-case quality                      |
-| **Excel · Jira**              | Test documentation and user-story tracking                 |
+| Technology                    | Role                                                  |
+| ----------------------------- | ----------------------------------------------------- |
+| **Java 21**                   | Automation language                                   |
+| **Selenium WebDriver 4.54.0** | Browser automation                                    |
+| **TestNG 7.11.0**             | Annotations, assertions, groups, suite configuration  |
+| **Maven + Surefire 3.5.4**    | Build, dependency management, test execution, reports |
+| **Page Object Model**         | Separation of page structure and test logic           |
+| **Postman**                   | API request collection and test scripts               |
+| **MySQL**                     | Simulated OpenCart database and SQL checks            |
+| **DeepEval + Gemini**         | AI-based scoring of test-case quality                 |
+| **Excel · Jira**              | Test documentation and user-story tracking            |
 
 <br/>
 
@@ -543,13 +543,13 @@ NHA-5-199/
 
 ## 👥 Team
 
-| Role | Name |
-| --- | --- |
-| 🎓 Instructor | Eng. Ahmed Essam |
-| 👑 Team Leader | Saif Mohamed |
-| 🧪 Software Tester | Nada Ibrahim |
-| 🧪 Software Tester | Malak Ramadan |
-| 🧪 Software Tester | Farida Medhat |
+| Role               | Name             |
+| ------------------ | ---------------- |
+| 🎓 Instructor      | Eng. Ahmed Essam |
+| 👑 Team Leader     | Saif Mohamed     |
+| 🧪 Software Tester | Malak Ramadan    |
+| 🧪 Software Tester | Nada Ibrahim     |
+| 🧪 Software Tester | Farida Medhat    |
 
 <div align="center">
 
