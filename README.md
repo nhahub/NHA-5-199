@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="C:\Users\reals\OneDrive\Desktop\Depi Testing Project\assets\Infograph.png" alt="OpenCart Website Testing Project Infographic" width="100%"/>
+<img src="Infograph.png" alt="OpenCart Website Testing Project Infographic" width="100%"/>
 
 <br/><br/>
 
